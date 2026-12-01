@@ -1,0 +1,68 @@
+.TodoEditor {
+    margin-top: 30px;
+    margin-bottom: 35px;
+}
+
+.TodoEditor h4 {
+    font-size: 18px;
+    color: #334155;
+    margin-bottom: 15px;
+    font-weight: 700;
+}
+
+.TodoEditor .editor_wrapper {
+    width: 100%;
+    display: flex;
+    gap: 12px;
+}
+
+.TodoEditor .error_message {
+    color: #ef6464;
+    font-size: 13px;
+    margin-top: 8px;
+    margin-bottom: 0;
+}
+
+.TodoEditor input {
+    flex: 1;
+    box-sizing: border-box;
+    border: 1px solid #dbe4f0;
+    border-radius: 10px;
+    padding: 16px;
+    font-size: 14px;
+    background-color: #f8fafc;
+    transition: all 0.2s ease;
+}
+
+.TodoEditor input::placeholder {
+    color: #a0aec0;
+}
+
+.TodoEditor input:focus {
+    outline: none;
+    border: 1px solid #318ce7;
+    background-color: white;
+    box-shadow: 0 0 0 3px rgba(49, 140, 231, 0.12);
+}
+
+.TodoEditor button {
+    cursor: pointer;
+    width: 85px;
+    border: none;
+    background-color: #318ce7;
+    color: white;
+    border-radius: 10px;
+    font-size: 14px;
+    font-weight: 600;
+    transition: all 0.2s ease;
+}
+
+.TodoEditor button:hover {
+    background-color: #1875d1;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 10px rgba(49, 140, 231, 0.2);
+}
+
+.TodoEditor button:active {
+    transform: translateY(0);
+}

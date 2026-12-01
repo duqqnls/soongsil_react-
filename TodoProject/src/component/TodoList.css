@@ -1,0 +1,31 @@
+/* 검색 폼에 스타일 적용 */
+.TodoList .searchbar {
+    margin-bottom: 25px;
+    width: 100%;
+    border: 1px solid #dbe4f0;
+    border-radius: 10px;
+    box-sizing: border-box;
+    padding: 15px;
+    font-size: 14px;
+    background-color: #f8fafc;
+    transition: all 0.2s ease;
+}
+
+/* 검색창 안내 문구 */
+.TodoList .searchbar::placeholder {
+    color: #a0aec0;
+}
+
+/* 검색 폼을 클릭했을 때의 스타일 적용 */
+.TodoList .searchbar:focus {
+    outline: none;
+    border: 1px solid #318ce7;
+    background-color: white;
+    box-shadow: 0 0 0 3px rgba(49, 140, 231, 0.12);
+}
+
+.TodoList .list_wrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}

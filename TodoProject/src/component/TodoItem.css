@@ -1,0 +1,68 @@
+.TodoItem {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 18px;
+    background-color: white;
+    border: 1px solid #e5edf5;
+    border-radius: 12px;
+    margin-bottom: 5px;
+    transition: all 0.2s ease;
+}
+
+.TodoItem:hover {
+    border-color: #93c5fd;
+    box-shadow: 0 3px 10px rgba(49, 140, 231, 0.08);
+}
+
+/* 체크박스 */
+.TodoItem .checkbox_col {
+    width: 20px;
+    display: flex;
+    align-items: center;
+}
+
+.TodoItem .checkbox_col input {
+    width: 17px;
+    height: 17px;
+    cursor: pointer;
+    accent-color: #318ce7;
+}
+
+/* 할 일 내용 */
+.TodoItem .title_col {
+    flex: 1;
+    font-size: 15px;
+    color: #334155;
+    font-weight: 500;
+}
+
+/* 완료된 할 일 */
+.TodoItem .title_col.done {
+    text-decoration: line-through;
+    color: #a0aec0;
+}
+
+/* 날짜 */
+.TodoItem .date_col {
+    font-size: 12px;
+    color: #94a3b8;
+}
+
+/* 삭제 버튼 */
+.TodoItem .btn_col button {
+    cursor: pointer;
+    color: #ef6464;
+    font-size: 12px;
+    font-weight: 600;
+    border: none;
+    background-color: #fff1f1;
+    border-radius: 7px;
+    padding: 8px 12px;
+    transition: all 0.2s ease;
+}
+
+.TodoItem .btn_col button:hover {
+    background-color: #fee2e2;
+    color: #dc2626;
+}
